@@ -1,22 +1,10 @@
-import Link from "next/link";
 import {
   Phone,
   Mail,
   MapPin,
-  ArrowUpRight,
-  Plane,
-  Truck,
-  PackageCheck,
-  FileText,
-  Pill,
-  Utensils,
-  Shirt,
-  Cpu,
 } from "lucide-react";
 import {
   SITE_CONFIG,
-  CORE_SERVICES,
-  SHIPMENT_CATEGORIES,
   PROCESS_STEPS,
 } from "@/data/site-content";
 import { PillButton } from "@/components/PillButton";
@@ -26,21 +14,9 @@ import { HeroSection } from "@/components/HeroSection";
 import { CorridorTicker } from "@/components/CorridorTicker";
 import { ParallaxImage } from "@/components/ParallaxImage";
 import { InternationalNetworkViz } from "@/components/InternationalNetworkViz";
+import { ServicesShowcase } from "@/components/ServicesShowcase";
+import { CategoriesShowcase } from "@/components/CategoriesShowcase";
 import { EnquiryForm } from "@/components/EnquiryForm";
-
-const serviceIcons = {
-  international: Plane,
-  domestic: Truck,
-  doorstep: PackageCheck,
-} as const;
-
-const categoryIcons = {
-  documents: FileText,
-  medicines: Pill,
-  "food-pickles": Utensils,
-  clothes: Shirt,
-  electronics: Cpu,
-} as const;
 
 export default function HomePage() {
   return (
@@ -74,45 +50,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-hairline border-b border-hairline">
-            {CORE_SERVICES.map((service, idx) => {
-              const Icon = serviceIcons[service.id];
-              return (
-                <Reveal key={service.id} delay={idx * 0.1}>
-                  <Link
-                    href={service.href}
-                    className="group flex flex-col justify-between h-full p-6 sm:p-9 transition-colors duration-300 hover:bg-stone/50"
-                  >
-                    <div>
-                      <div className="flex items-center justify-between mb-10">
-                        <span className="mono-kicker text-muted">
-                          {service.code}
-                        </span>
-                        <Icon
-                          className="h-5 w-5 text-black/70 transition-transform duration-300 ease-out group-hover:scale-110 group-hover:rotate-3"
-                          aria-hidden="true"
-                        />
-                      </div>
-                      <h3 className="text-2xl sm:text-3xl font-medium tracking-tight mb-4 transition-transform duration-300 group-hover:translate-x-1">
-                        {service.title}
-                      </h3>
-                      <p className="text-sm sm:text-base text-black/70 leading-relaxed">
-                        {service.summary}
-                      </p>
-                    </div>
-
-                    <div className="mt-10 pt-5 border-t border-hairline flex items-center justify-between text-xs font-bold uppercase tracking-[0.08em]">
-                      <span>Explore service</span>
-                      <ArrowUpRight
-                        className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-                        aria-hidden="true"
-                      />
-                    </div>
-                  </Link>
-                </Reveal>
-              );
-            })}
-          </div>
+          <ServicesShowcase />
         </div>
       </section>
 
@@ -181,41 +119,10 @@ export default function HomePage() {
               </Reveal>
             </div>
 
-            <div className="lg:col-span-7 divide-y divide-black/15 border-t border-b border-black/15">
-              {SHIPMENT_CATEGORIES.map((cat, idx) => {
-                const Icon = categoryIcons[cat.id];
-                return (
-                  <Reveal key={cat.id} delay={idx * 0.06}>
-                    <div className="group py-7 sm:py-8 flex flex-col sm:flex-row sm:items-start justify-between gap-5 transition-colors hover:bg-white/40 px-2 -mx-2">
-                      <div className="flex items-start gap-4">
-                        <div className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center border border-black/20 bg-white transition-transform duration-300 group-hover:scale-105">
-                          <Icon className="h-4 w-4 text-black" aria-hidden="true" />
-                        </div>
-                        <div>
-                          <span className="mono-kicker text-black/55 block mb-1">
-                            {cat.code}
-                          </span>
-                          <h3 className="text-xl sm:text-2xl font-medium tracking-tight mb-2">
-                            {cat.title}
-                          </h3>
-                          <p className="text-sm sm:text-base text-black/75 leading-relaxed max-w-xl">
-                            {cat.summary}
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </Reveal>
-                );
-              })}
-
-              <div className="py-7 flex flex-wrap items-center justify-between gap-4">
-                <span className="text-sm font-medium text-black/80">
-                  Review full handling &amp; documentation criteria
-                </span>
-                <PillButton href="/services" variant="dark">
-                  View all handling rules
-                </PillButton>
-              </div>
+            <div className="lg:col-span-7">
+              <Reveal delay={0.1}>
+                <CategoriesShowcase />
+              </Reveal>
             </div>
           </div>
         </div>

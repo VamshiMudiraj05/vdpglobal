@@ -6,6 +6,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { PageLoader } from "@/components/PageLoader";
+import { ScrollProgress } from "@/components/ScrollProgress";
 
 const neueMontreal = localFont({
   src: [
@@ -94,6 +95,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <PageLoader />
+        <ScrollProgress />
         <Navbar />
         <main id="main-content" className="flex-1">
           {children}
