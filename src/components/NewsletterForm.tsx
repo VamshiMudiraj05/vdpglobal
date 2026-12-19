@@ -55,7 +55,7 @@ export function NewsletterForm() {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="Email *"
-          className="flex-1 border border-white/25 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-white/45 focus:border-white focus:outline-none transition-colors"
+          className="flex-1 border border-white/25 bg-white/5 px-4 py-3 text-base sm:text-sm text-white placeholder:text-white/45 focus:border-white focus:outline-none transition-colors"
         />
         <button
           type="submit"

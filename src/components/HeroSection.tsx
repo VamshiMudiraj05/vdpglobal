@@ -87,13 +87,14 @@ export function HeroSection() {
               transition={{ duration: 0.65, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
               className="flex flex-wrap items-center gap-3"
             >
-              <PillButton href="/contact" variant="light">
+              <PillButton href="/contact" variant="light" className="w-full sm:w-auto">
                 Contact us
               </PillButton>
               <PillButton
                 href={SITE_CONFIG.contact.phoneHref}
                 variant="outline-light"
                 external
+                className="w-full sm:w-auto"
               >
                 Call {SITE_CONFIG.contact.phoneShort}
               </PillButton>

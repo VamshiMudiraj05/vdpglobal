@@ -24,6 +24,11 @@ html {
   scroll-behavior: smooth;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   background-color: var(--vdp-white);
   color: var(--vdp-black);
@@ -37,16 +42,16 @@ body {
 
 /* Editorial typography helpers matching UI reference scale */
 .display-hero {
-  font-size: clamp(2.5rem, 6.2vw, 5rem);
+  font-size: clamp(2.15rem, 6vw, 5rem);
   font-weight: 500;
-  line-height: 0.98;
+  line-height: 1;
   letter-spacing: -0.02em;
 }
 
 .display-section {
-  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+  font-size: clamp(1.625rem, 3.4vw, 2.75rem);
   font-weight: 500;
-  line-height: 1.08;
+  line-height: 1.1;
   letter-spacing: -0.015em;
 }
 

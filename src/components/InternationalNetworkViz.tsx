@@ -154,7 +154,7 @@ export function InternationalNetworkViz() {
         </div>
 
         {/* Right: Corridor Selector List */}
-        <div className="lg:col-span-5 divide-y divide-white/12">
+        <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 divide-y divide-white/12 sm:divide-x lg:divide-x-0">
           {GLOBAL_CORRIDORS.map((corridor, idx) => {
             const isActive = idx === selectedIndex;
             return (

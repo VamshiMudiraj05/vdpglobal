@@ -7,7 +7,7 @@ export function Footer() {
 
   return (
     <footer className="bg-black text-white border-t border-white/15">
-      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 pt-16 pb-8">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 pt-16 pb-20 sm:pb-8">
         {/* Top Columns */}
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12 pb-16 border-b border-white/15">
           {/* Menu */}
@@ -105,7 +105,7 @@ export function Footer() {
         {/* Monumental Typographic Brand Lockup (UI Reference signature) */}
         <div className="py-10 sm:py-14 border-b border-white/15 overflow-hidden">
           <p
-            className="font-medium tracking-[-0.03em] leading-[0.88] text-white select-none text-[clamp(2.4rem,9.2vw,8.5rem)] whitespace-nowrap"
+            className="font-medium tracking-[-0.03em] leading-[0.88] text-white select-none text-[clamp(2rem,10.5vw,8.5rem)] whitespace-nowrap"
             aria-hidden="true"
           >
             VDP GLOBAL

@@ -96,7 +96,7 @@ export function EnquiryForm() {
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
             placeholder="What's your name?"
-            className="w-full border border-hairline bg-white px-4 py-3 text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors"
+            className="w-full border border-hairline bg-white px-4 py-3 text-base sm:text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors"
           />
         </div>
 
@@ -115,7 +115,7 @@ export function EnquiryForm() {
             value={form.email}
             onChange={(e) => setForm({ ...form, email: e.target.value })}
             placeholder="What's your email?"
-            className="w-full border border-hairline bg-white px-4 py-3 text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors"
+            className="w-full border border-hairline bg-white px-4 py-3 text-base sm:text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors"
           />
         </div>
       </div>
@@ -135,7 +135,7 @@ export function EnquiryForm() {
             value={form.destination}
             onChange={(e) => setForm({ ...form, destination: e.target.value })}
             placeholder="e.g. USA, UK, UAE, Mumbai"
-            className="w-full border border-hairline bg-white px-4 py-3 text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors"
+            className="w-full border border-hairline bg-white px-4 py-3 text-base sm:text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors"
           />
         </div>
 
@@ -151,7 +151,7 @@ export function EnquiryForm() {
             name="category"
             value={form.category}
             onChange={(e) => setForm({ ...form, category: e.target.value })}
-            className="w-full border border-hairline bg-white px-4 py-3 text-sm text-black focus:border-black focus:outline-none transition-colors"
+            className="w-full border border-hairline bg-white px-4 py-3 text-base sm:text-sm text-black focus:border-black focus:outline-none transition-colors"
           >
             <option value="International courier">International courier</option>
             <option value="Domestic courier">Domestic courier</option>
@@ -179,7 +179,7 @@ export function EnquiryForm() {
           value={form.phone}
           onChange={(e) => setForm({ ...form, phone: e.target.value })}
           placeholder="+91 ..."
-          className="w-full border border-hairline bg-white px-4 py-3 text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors"
+          className="w-full border border-hairline bg-white px-4 py-3 text-base sm:text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors"
         />
       </div>
 
@@ -198,7 +198,7 @@ export function EnquiryForm() {
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}
           placeholder="Write your message... (destination, approximate weight, and item details)"
-          className="w-full border border-hairline bg-white px-4 py-3 text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors resize-y"
+          className="w-full border border-hairline bg-white px-4 py-3 text-base sm:text-sm text-black placeholder:text-muted focus:border-black focus:outline-none transition-colors resize-y"
         />
       </div>
 
